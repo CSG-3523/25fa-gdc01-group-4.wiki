@@ -3,7 +3,7 @@
 **Game Title**: Secrets of the Mystic Forest   
 **Genre**: Crafting Adventure   
 **Core Objective**: Solve puzzles and defeat enemies  
-**Theme/Goal**: Survival  
+**Theme/Goal**: Survival & Resource Management
 **Main Gameplay Focus**: Combat and puzzle-solving 
 
 ---
