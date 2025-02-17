@@ -4,7 +4,7 @@
 **Genre**: Crafting Adventure   
 **Core Objective**: Solve puzzles and defeat enemies  
 **Theme/Goal**: Survival & Resource Management  
-**Main Gameplay Focus**: Combat and puzzle-solving 
+**Main Gameplay Focus**: Combat and minigames
 
 ---
 #### **1. Player Control**  
