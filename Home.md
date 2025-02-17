@@ -47,7 +47,7 @@ Game mechanics are the systems and rules that guide player actions. This section
 #### **5. User Interface**  
 - **Main UI Elements**: health, mana/energy, inventory   
 - **Start Screen**: title, play button, options button)  
-- **End Screen**: summary of progress, achievements play time 
+- **End Screen**: summary of progress, achievements, play time 
 ---
 #### **6. Other Features**  
 - **Key Features**:  
