@@ -18,10 +18,10 @@ In this game, you control Rosa.
 Game mechanics are the systems and rules that guide player actions. This section helps you define the core actions players will take to achieve their goals and how they interact with the game. 
 
 - **Core Mechanics**: fighting, collecting, crafting   
-- **Resources**: inventory items, mana   
+- **Resources**: inventory items, mana/energy,    
 - **Rules**:  
   - **Resource Usage**: health is consumed by taking damage, inventory items are used to craft items that are used to gain resources or help in combat  
-  - **Action Limitations**: mana can be restored after resting   
+  - **Action Limitations**: mana/energy can be restored after resting   
   - **Penalties for Failure**: losing health 
 - **Conflict**: enemies and environmental obstacles 
 - **Boundaries**: physical boundaries, level limits, restricted actions 
