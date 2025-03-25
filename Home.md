@@ -8,7 +8,7 @@
 
 ---
 #### **1. Player Control**  
-In this game, you control Rosa.  
+In this game, you play as Rosa.  
 - **Controller Type**: Keyboard (WASD, E, I, M, etc..) and Mouse  
 - **Perspective**: Third-person  
 - **Basic Actions**: Walk, pick up objects, interact with the environment  
