@@ -57,7 +57,7 @@ Internal Stakeholders:
 * QA Manager: Manages the testing process, ensuring game stability and quality.
 * Marketing Lead: Handles the marketing strategy, promotional materials, and community engagement.
 
-<p>External Stakeholders:
+<p> External Stakeholders:
 * Players/Community: End-users who will provide feedback, bug reports, and reviews post-launch.
 * Game Publishers: Any external entities who may be involved in publishing or distributing the game.
 * External Contractors: Freelance specialists, if any, hired for specific tasks such as music composition or voice acting.
