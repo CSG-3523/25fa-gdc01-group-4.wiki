@@ -19,20 +19,39 @@
 - 
 ---
 ### **Project Objectives**  
-<p> 
+1. Develop a fully functional survival gameplay loop that incorporates crafting, resource, and combat mechanics
+1. Create a semi-open-world environment with day/night cycle
+1. Build an aesthetically pleasing and cohesive UI and visuals
+1. 
 
 ---
 ### **Project Deliverables**  
-<p> 
+- Playable gameplay prototype
+- Game assets
+- Game documentation
+- Alpha build
 
 ---
 ### **Project Milestones & Timeline**  
-<p> 
+
 
 ---
 ### **Project Scope**  
 <p> 
 
 ---
-### **Project**  
+### **Stakeholders**  
 <p> 
+
+---
+### **Budget Estimate**  
+<p> 
+
+---
+### **Risk Management**  
+<p> 
+
+---
+### **Success Criteria**  
+<p> 
+***
