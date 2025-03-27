@@ -1,7 +1,44 @@
+### Overview
+**Project Title**: Secrets of the Mystic Forest   
+**Genre**: Crafting Adventure   
+**Platform**: PC/Web
+**Target Audience**: Players who enjoy crafting and card battling mechanics.
+
+### Game Premise:
+Secrets of the Mystic Forest is ...
+
+### X-Statement:
+...
+
+### Game Premise:
+...
+
+### Game Level Requirements
+...
+
+### Game Objects
+...
+
+### Game Controls
+**Movement**: WASD for movement
+**Interact**: E to interact
+**Combat**: Left Mouse to drag cards
+**Pause/Inventory**: ESC to pause, Tab to open inventory, Left Click to interact with inventory & crafting 
+
+### Game Flow and Mechanics
+#### Start Screen
+- Start screen with game title
+- Button options for Start, Options, and Quit
+
+#### Main Gameplay
+
+
+### Game End Conditions
+...
+
+---- Below is the prior stuff
 meow
 creative/development side, talks about how the game is actually supposed to be 
-
-
 
  #### **Project Concept**   
 
