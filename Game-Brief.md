@@ -20,10 +20,10 @@ Secrets of the Mystic Forest is ...
 ...
 
 ### Game Controls
-**Movement**: WASD for movement
-**Interact**: E to interact
-**Combat**: Left Mouse to drag cards
-**Pause/Inventory**: ESC to pause, Tab to open inventory, Left Click to interact with inventory & crafting 
+- **Movement**: WASD for movement
+- **Interact**: E to interact
+- **Combat**: Left Mouse to drag cards
+- **Pause/Inventory**: ESC to pause, Tab to open inventory, Left Click to interact with inventory & crafting 
 
 ### Game Flow and Mechanics
 #### Start Screen
