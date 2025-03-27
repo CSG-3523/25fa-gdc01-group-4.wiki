@@ -19,10 +19,10 @@
 - 
 ---
 ### **Project Objectives**  
+1. Create a cohesive crafting loop
 1. Develop a fully functional survival gameplay loop that incorporates crafting, resource, and combat mechanics
 1. Create a semi-open-world environment with day/night cycle
 1. Build an aesthetically pleasing and cohesive UI and visuals
-1. 
 
 ---
 ### **Project Deliverables**  
