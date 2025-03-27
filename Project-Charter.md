@@ -13,10 +13,10 @@
 <p> This is designed for players who like to theory craft as well as incorporating a casual survival gameplay loop. The purpose of the project is to offer an engaging experience for those who like unique forms of combat linked with the challenge of staying alive each day and feeling rewarded for their choices.
 
 #### **Team Members & Responsibilities**
-- Annette Lau
-- Carter Enos
-- Jacob Orndorff
-- Zach Adams
+- Annette Lau - overworld, sound, storyboarding
+- Carter Enos - minigames, artwork
+- Jacob Orndorff - combat
+- Zach Adams - crafting, UI
 ---
 ### **Project Objectives**  
 1. Create a cohesive crafting loop
