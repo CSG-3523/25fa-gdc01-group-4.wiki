@@ -8,8 +8,9 @@
 Secrets of the Mystic Forest is ...
 
 ### X-Statement:
-Craft to advance, fight to survive!
-Do you have what it takes to survive the forest?
+*Craft to advance, fight to survive!*
+
+*Do you have what it takes to survive the forest?*
 
 ### Game Premise:
 ...
