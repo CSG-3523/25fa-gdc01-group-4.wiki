@@ -16,3 +16,10 @@ business-facing document. outlines budget, project bullshit
 
 ---
 #### **Team Members & Responsibilities**
+- 
+- 
+- 
+---
+#### ****  
+<p> 
+
