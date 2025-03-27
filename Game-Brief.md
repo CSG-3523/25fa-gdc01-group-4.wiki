@@ -41,7 +41,8 @@ Secrets of the Mystic Forest is ...
 ### Game End Conditions
 ...
 
----- Below is the prior stuff
+--- 
+Below is the prior stuff
 meow
 creative/development side, talks about how the game is actually supposed to be 
 
