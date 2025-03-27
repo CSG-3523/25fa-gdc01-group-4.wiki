@@ -1,1 +1,60 @@
 meow
+creative/development side, talks about how the game is actually supposed to be 
+
+ #### **Project Concept**   
+
+**Game Title**: Secrets of the Mystic Forest   
+**Genre**: Crafting Adventure   
+**Core Objective**: Solve puzzles and defeat enemies  
+**Theme/Goal**: Survival & Resource Management  
+**Main Gameplay Focus**: Combat and minigames
+
+---
+#### **1. Player Control**  
+In this game, you play as Rosa.  
+- **Controller Type**: Keyboard (WASD, E, I, M, etc..) and Mouse  
+- **Perspective**: Third-person  
+- **Basic Actions**: Walk, pick up objects, interact with the environment  
+- **Special Interactions**: fight, use items, talk to NPCs 
+---
+#### **2. Game Mechanics**  
+Game mechanics are the systems and rules that guide player actions. This section helps you define the core actions players will take to achieve their goals and how they interact with the game. 
+
+- **Core Mechanics**: fighting, collecting, crafting   
+- **Resources**: inventory items, mana/energy, time (in certain minigames)   
+- **Rules**:  
+  - **Resource Usage**: health is consumed by taking damage, inventory items are used to craft items that are used to gain resources or help in combat  
+  - **Action Limitations**: mana/energy can be restored after resting   
+  - **Penalties for Failure**: losing health 
+- **Conflict**: enemies and environmental obstacles 
+- **Boundaries**: physical boundaries, level limits, restricted actions 
+- **Outcomes**:  
+  - **Winning Conditions**: completing a level, defeating a boss  
+  - **Failure Conditions**: losing all health  
+  - **Rewards**: unlocking new levels, gaining items, earning achievements
+
+---
+#### **3. Game Loop**  
+- **Initial Action**: start level, enter area  
+- **Player Decision**: solve a puzzle, fight an enemy, explore  
+- **Result**: gain item, unlock area, lose health  
+- **Feedback**: visual cues, sound effects  
+- **Repetition**: continue to solve puzzles, fight enemies, explore more areas
+---
+#### **4. Sound & Effects**  
+- **Action Sound Effects**: attacking, picking up items completing tasks 
+- **Environmental Sounds**: background music  
+- **Visual Effects**: particle effects, lighting on interactions, visual feedback for actions  
+- **Optional Effects**: unique sounds for special actions 
+---
+#### **5. User Interface**  
+- **Main UI Elements**: health, mana/energy, inventory   
+- **Start Screen**: title, play button, options button)  
+- **End Screen**: summary of progress, achievements, play time 
+---
+#### **6. Other Features**  
+- **Key Features**:  
+  - **[Feature 1]**: relaxing gameplay  
+  - **[Feature 2]**: replayability 
+  - **[Feature 3]**: puzzle-solving elements
+  ---
