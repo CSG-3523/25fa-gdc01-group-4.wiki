@@ -16,7 +16,7 @@
 - Annette Lau - overworld, sound, storyboarding
 - Carter Enos - minigames, artwork
 - Jacob Orndorff - combat
-- Zach Adams - crafting, UI
+- Zach Adams - crafting, inventory, UI
 ---
 ### **Project Objectives**  
 1. Create a cohesive crafting loop
