@@ -11,7 +11,6 @@ business-facing document. outlines budget, project bullshit
 ---
 #### **Purpose**  
 In this game, you play as Rosa, a girl who is stuck in an inescapable prison-like level, and attain resources and combat cards in order to escape. Players go through resource gathering to crafting to combat mechanics in order to survive each day. There is a combat tower that the player must go through in order to defeat the boss, who reigns that the top of the tower. The game is straightforward, however has a vast diversity and complexity on how they would like to play as there will be different varieties of cards to combat with.
-
 This is designed for players who like to theory craft as well as incorporating a casual survival gameplay loop. The purpose of the project is to offer an engaging experience for those who like unique forms of combat linked with the challenge of staying alive each day and feeling rewarded for their choices.
 ---
 #### **Team Members & Responsibilities**
