@@ -37,21 +37,43 @@
 
 ---
 ### **Project Scope**  
-<p> 
+- Game Design: Development of core game mechanics, including inventory, crafting, and survival needs management.
+- Art and Environment Design: Creation of a visually engaging wilderness environment, wildlife models, and necessary UI elements.
+- Programming: Implementation of core systems (e.g., resource management, AI behaviors, day/night cycle, combat systems).
+- Testing: Continuous testing throughout all stages, including functional testing, balancing, and performance optimization.
+- Post-Launch: Deployment of patches and updates based on player feedback, bug reports, and additional content (if applicable).
+
+<p> Out of Scope: 
+- Multiplayer features are not included in the initial project scope.
 
 ---
 ### **Stakeholders**  
-<p> 
+Internal Stakeholders:
+
+* Project Manager (PM): Oversees project progress, timelines, and resource allocation.
+* Lead Designer: Responsible for the overall game design, including mechanics, systems, and player experience.
+* Lead Programmer: Ensures the technical development of game systems and integration of core features.
+* Lead Artist: Directs the visual design of the game, including environment art, wildlife models, and UI elements.
+* QA Manager: Manages the testing process, ensuring game stability and quality.
+* Marketing Lead: Handles the marketing strategy, promotional materials, and community engagement.
+
+<p>External Stakeholders:
+* Players/Community: End-users who will provide feedback, bug reports, and reviews post-launch.
+* Game Publishers: Any external entities who may be involved in publishing or distributing the game.
+* External Contractors: Freelance specialists, if any, hired for specific tasks such as music composition or voice acting.
 
 ---
 ### **Budget Estimate**  
-<p> 
+- Time
 
 ---
 ### **Risk Management**  
-<p> 
+- Complexity of the gameplay
+- Delays in priorities
+- Combat balancing
 
 ---
 ### **Success Criteria**  
-<p> 
-***
+- Playable crafting mechanic
+- Playable combat
+- Playable resource management
