@@ -5,7 +5,7 @@
 **Target Audience**: Players who enjoy crafting and card battling mechanics.
 
 ### Game Concept:
-Secrets of the Mystic Forest is a survival game where players are dropped into the wilderness. Players must participate fight through a tower of enemies through card battles, while collecting resources in the overworld to create new and more powerful cards to help them along their journey. The gameplay is primary focused on gathering minigames and card battling in the tower, with crafting included for creating cards and tools. The game aims to provide both fun minigames and exploration with satisfying and strategic card battles.
+Secrets of the Mystic Forest is a survival game where players are dropped into the wilderness. Players must fight through a tower of enemies in a series of card battles, while collecting resources in the overworld to create new and more powerful cards to help them along their journey. The gameplay is primary focused on gathering minigames and card battling in the tower, with crafting included for creating cards and tools. The game aims to provide both fun minigames and exploration with satisfying and strategic card battles.
 
 ### X-Statement:
 *Craft to advance, fight to survive!*     
