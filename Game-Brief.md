@@ -15,7 +15,12 @@ Secrets of the Mystic Forest is a survival game where players are dropped into t
 The player takes the role of a person alone in the Mystic Forest. The objective is to reach the last level of the battle tower by building cards through gathering resources to craft new cards or by completing battles. The player manages their health through food items to heal them. Resources can be gathered through defeating enemies in the tower and completing mini games in the overworld. The battle system is an action deck builder.
 
 ### Game Level Requirements
-...
+- **Inventory & Crafting System**: Inventory for the player's resources and cards. Menu for managing the player's inventory and crafting new items like cards and tools.
+- **UI**: UI to display things like health and possibly some portion of the inventory (like a hotbar).
+- **2D Character Controller**: Means of controlling the player using WASD to navigate the world.
+- **Menu**: A main menu for accessing options, quitting the game, and leaving the game, alongside a pause menu for reaching the options and returning to the main menu.
+- **Battle Tower**: Location to facilitate battling and gathering resources by defeating enemies
+- **Overworld**: Location to participate in mini games to gather resources.
 
 ### Game Objects
 - **Resource Nodes**: Wood, Sticks, Fiber, Stone, Metal, Fish, Berries, Apples, Monster Loot, etc.
@@ -34,75 +39,12 @@ The player takes the role of a person alone in the Mystic Forest. The objective 
 - Button options for Start, Options, and Quit
 
 #### Main Gameplay
-- The player explores, gathering resources like wood...
+- The player explores, gathering resources like wood, stone, fiber, and fish.
+- The player crafts cards and tools for participating in battles and further resource gathering.
+- Battles with NPC enemies in the battle tower provides a combat challenge.
 
 #### End Screen
-...
+- Option to restart or quit the game.
 
 ### Game End Conditions
-...
-
---- 
-Below is the prior stuff
-
-meow
-
-creative/development side, talks about how the game is actually supposed to be 
-
- #### **Project Concept**   
-
-**Game Title**: Secrets of the Mystic Forest   
-**Genre**: Crafting Adventure   
-**Core Objective**: Solve puzzles and defeat enemies  
-**Theme/Goal**: Survival & Resource Management  
-**Main Gameplay Focus**: Combat and minigames
-
----
-#### **1. Player Control**  
-In this game, you play as Rosa.  
-- **Controller Type**: Keyboard (WASD, E, I, M, etc..) and Mouse  
-- **Perspective**: Third-person  
-- **Basic Actions**: Walk, pick up objects, interact with the environment  
-- **Special Interactions**: fight, use items, talk to NPCs 
----
-#### **2. Game Mechanics**  
-Game mechanics are the systems and rules that guide player actions. This section helps you define the core actions players will take to achieve their goals and how they interact with the game. 
-
-- **Core Mechanics**: fighting, collecting, crafting   
-- **Resources**: inventory items, mana/energy, time (in certain minigames)   
-- **Rules**:  
-  - **Resource Usage**: health is consumed by taking damage, inventory items are used to craft items that are used to gain resources or help in combat  
-  - **Action Limitations**: mana/energy can be restored after resting   
-  - **Penalties for Failure**: losing health 
-- **Conflict**: enemies and environmental obstacles 
-- **Boundaries**: physical boundaries, level limits, restricted actions 
-- **Outcomes**:  
-  - **Winning Conditions**: completing a level, defeating a boss  
-  - **Failure Conditions**: losing all health  
-  - **Rewards**: unlocking new levels, gaining items, earning achievements
-
----
-#### **3. Game Loop**  
-- **Initial Action**: start level, enter area  
-- **Player Decision**: solve a puzzle, fight an enemy, explore  
-- **Result**: gain item, unlock area, lose health  
-- **Feedback**: visual cues, sound effects  
-- **Repetition**: continue to solve puzzles, fight enemies, explore more areas
----
-#### **4. Sound & Effects**  
-- **Action Sound Effects**: attacking, picking up items completing tasks 
-- **Environmental Sounds**: background music  
-- **Visual Effects**: particle effects, lighting on interactions, visual feedback for actions  
-- **Optional Effects**: unique sounds for special actions 
----
-#### **5. User Interface**  
-- **Main UI Elements**: health, mana/energy, inventory   
-- **Start Screen**: title, play button, options button)  
-- **End Screen**: summary of progress, achievements, play time 
----
-#### **6. Other Features**  
-- **Key Features**:  
-  - **[Feature 1]**: relaxing gameplay  
-  - **[Feature 2]**: replayability 
-  - **[Feature 3]**: puzzle-solving elements
-  ---
+The game ends when players reach the end of the battle tower. 
