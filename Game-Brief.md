@@ -18,7 +18,7 @@ The player takes the role of a person alone in the Mystic Forest. The objective 
 ...
 
 ### Game Objects
-- **Resource Nodes**: Wood, Sticks, Fiber, Stone, Metal, Fish, Berries, Apples
+- **Resource Nodes**: Wood, Sticks, Fiber, Stone, Metal, Fish, Berries, Apples, Monster Loot, etc.
 - **Cards**: Cards for battling
 - **Health and Status Items**: Food like Fish, Berries, Apples, etc.
 
