@@ -1,10 +1,7 @@
 ### Overview
-**Project Title**: Secrets of the Mystic Forest
-   
-**Genre**: Crafting Adventure   
-
-**Platform**: PC/Web
-
+**Project Title**: Secrets of the Mystic Forest     
+**Genre**: Crafting Adventure    
+**Platform**: PC/Web     
 **Target Audience**: Players who enjoy crafting and card battling mechanics.
 
 ### Game Concept:
