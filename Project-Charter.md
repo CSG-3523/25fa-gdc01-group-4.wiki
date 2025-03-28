@@ -8,7 +8,7 @@
 
 ---
 ### **Project Overview**  
-<p> In this game, you play as Rosa, a girl who is stuck in an inescapable prison-like level, and must attain resources and combat cards in order to escape. Players will gather resources for crafting and combat in order to survive. There is a combat dungeon that the player must go through in order to defeat the boss, who reigns that the bottom of the dungeon. To defeat the boss and various enemies throughout the level, the player must craft cards from the resources they've gathered for a turn-based combat system. This game is straightforward, but leads to a complex and diverse gameplay experience as there will be different varieties of cards to combat with.
+<p> In this game, you play as a character who is stuck in an inescapable prison-like level, and must attain resources and combat cards in order to escape. Players will gather resources for crafting and combat in order to survive. There is a combat dungeon that the player must go through in order to defeat the boss, who reigns that the bottom of the dungeon. To defeat the boss and various enemies throughout the level, the player must craft cards from the resources they've gathered for a turn-based combat system. This game is straightforward, but leads to a complex and diverse gameplay experience as there will be different varieties of cards to combat with.
 
 <p> This is designed for players who like to theory craft as well as incorporating a casual survival gameplay loop. The purpose of the project is to offer an engaging experience for those who like unique forms of combat linked with the challenge of staying alive each day and feeling rewarded for their choices.
 
