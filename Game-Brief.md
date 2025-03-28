@@ -12,7 +12,7 @@ Secrets of the Mystic Forest is a survival game where players are dropped into t
 *Do you have what it takes to survive the forest?*
 
 ### Game Premise:
-The player takes the role of a person alone in the Mystic Forest. The objective is to reach the last level of the battle tower by building cards through gathering resources to craft new cards or completing battles. The player manages their health through food items to heal them. Resources can be gathered through defeating enemies in the tower and completing mini games in the overworld. The battle system is an action deck builder.
+The player takes the role of a person alone in the Mystic Forest. The objective is to reach the last level of the battle tower by building cards through gathering resources to craft new cards or by completing battles. The player manages their health through food items to heal them. Resources can be gathered through defeating enemies in the tower and completing mini games in the overworld. The battle system is an action deck builder.
 
 ### Game Level Requirements
 ...
