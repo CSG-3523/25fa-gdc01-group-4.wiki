@@ -71,7 +71,7 @@
   <tr>
     <td>101</td>
     <td>Berries</td>
-    <td>Found in bushes. Restores a small amount of health</td>
+    <td>Restores HP</td>
     <td>+# HP</td>
     <td>Instant</td>
     <td>99</td>
