@@ -27,7 +27,7 @@
     <td>...</td>
     <td>Metal.png</td>
   </tr>
-  <td>003</td>
+    <td>003</td>
     <td>Wood</td>
     <td>Basic Wooden Material</td>
     <td>Common</td>
@@ -35,7 +35,7 @@
     <td>...</td>
     <td>Wood.png</td>
   </tr>
-  <td>004</td>
+    <td>004</td>
     <td>Sticks</td>
     <td>Wooden Crafting Material</td>
     <td>Uncommon</td>
@@ -43,7 +43,7 @@
     <td>...</td>
     <td>Sticks.png</td>
   </tr>
-  <td>005</td>
+    <td>005</td>
     <td>Fiber</td>
     <td>Organic Crafting Material</td>
     <td>Common</td>
