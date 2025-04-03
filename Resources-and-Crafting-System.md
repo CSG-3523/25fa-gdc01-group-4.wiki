@@ -56,9 +56,9 @@
   </tr>
 </table>
 
--Stone and metal are crafting ingredients collected in the mines,
+-Stone and metal are crafting ingredients collected in the mines as a minigame reward,
   </tr>
--Sticks and fiber are crafting ingredients found in bushes in the forest
+-Sticks and fiber are crafting ingredients found when interacting with bushes in the forest
 
 
 ### **Consumables Table**
