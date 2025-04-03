@@ -15,7 +15,7 @@
     <td>Sturdy Rocks</td>
     <td>Common</td>
     <td>99</td>
-    <td>...</td>
+    <td>TBD</td>
     <td>Stone.png</td> 
   </tr>
   <tr>
@@ -24,7 +24,7 @@
     <td>Basic Metal Ore</td>
     <td>Uncommon</td>
     <td>99</td>
-    <td>...</td>
+    <td>TBD</td>
     <td>Metal.png</td>
   </tr>
   <tr>
@@ -33,7 +33,7 @@
     <td>Basic Wooden Material</td>
     <td>Common</td>
     <td>99</td>
-    <td>...</td>
+    <td>TBD</td>
     <td>Wood.png</td>
   </tr>
   <tr>
@@ -42,7 +42,7 @@
     <td>Wooden Crafting Material</td>
     <td>Uncommon</td>
     <td>99</td>
-    <td>...</td>
+    <td>TBD</td>
     <td>Sticks.png</td>
   </tr>
   <tr>
@@ -51,7 +51,7 @@
     <td>Organic Crafting Material</td>
     <td>Common</td>
     <td>99</td>
-    <td>...</td>
+    <td>TBD</td>
     <td>Fiber.png</td>
   </tr>
 </table>
