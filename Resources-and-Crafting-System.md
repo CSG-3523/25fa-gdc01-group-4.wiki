@@ -60,6 +60,7 @@
   </tr>
 -Sticks and fiber are found in bushes in the forest
 
+
 ### **Consumables Table**
 <table>
   <tr>
@@ -144,6 +145,11 @@
   </tr>
   <tr>
 </table>
+
+-Berries (common) and apples (rare) are found while foraging in bushes and is an easy to recover a small amount of health,
+  </tr>
+-Bass (common), carp (common), flounder (uncommon), tilapia (rare), and catfish (legendary) are caught while fishing and provide a moderate amount of health depending on the rarity of the fish.
+
 
 ### **Crafting Recipes Table**
 <table>
