@@ -162,16 +162,16 @@
   </tr>
   <tr>
     <td>201</td>
-    <td>Iron Sword</td>
-    <td>Iron Ore(2), Wood(1)</td>
-    <td>5 sec</td>
+    <td>TBD</td>
+    <td>TBD</td>
+    <td># sec</td>
     <td>Crafting Table</td>
   </tr>
   <tr>
     <td>202</td>
-    <td>Gold Sword</td>
-    <td>Gold Ore(2), Wood(1)</td>
-    <td>10 sec</td>
+    <td>TBD</td>
+    <td>TBD</td>
+    <td># sec</td>
     <td>Crafting Table</td>
   </tr>
 </table>
