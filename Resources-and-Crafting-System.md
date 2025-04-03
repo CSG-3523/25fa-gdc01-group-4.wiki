@@ -79,6 +79,66 @@
     <td>Berries.png</td>
   </tr>
   <tr>
+    <td>102</td>
+    <td>Apple</td>
+    <td>Restores HP</td>
+    <td>+# HP</td>
+    <td>Instant</td>
+    <td>99</td>
+    <td>#</td>
+    <td>Apple.png</td>
+  </tr>
+  <tr>
+    <td>103</td>
+    <td>Bass</td>
+    <td>Restores HP</td>
+    <td>+# HP</td>
+    <td>Instant</td>
+    <td>99</td>
+    <td>#</td>
+    <td>Bass.png</td>
+  </tr>
+  <tr>
+    <td>104</td>
+    <td>Carp</td>
+    <td>Restores HP</td>
+    <td>+# HP</td>
+    <td>Instant</td>
+    <td>99</td>
+    <td>#</td>
+    <td>Carp.png</td>
+  </tr>
+  <tr>
+    <td>105</td>
+    <td>Flounder</td>
+    <td>Restores HP</td>
+    <td>+# HP</td>
+    <td>Instant</td>
+    <td>99</td>
+    <td>#</td>
+    <td>Flounder.png</td>
+  </tr>
+  <tr>
+    <td>106</td>
+    <td>Tilapia</td>
+    <td>Restores HP</td>
+    <td>+# HP</td>
+    <td>Instant</td>
+    <td>99</td>
+    <td>#</td>
+    <td>Tilapia.png</td>
+  </tr>
+  <tr>
+    <td>107</td>
+    <td>Catfish</td>
+    <td>Restores HP</td>
+    <td>+# HP</td>
+    <td>Instant</td>
+    <td>99</td>
+    <td>#</td>
+    <td>Catfish.png</td>
+  </tr>
+  <tr>
 </table>
 
 ### **Crafting Recipes Table**
