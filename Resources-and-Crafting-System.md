@@ -148,7 +148,7 @@
 
 -Berries (common) and apples (rare) are found while foraging in bushes and is an easy to recover a small amount of health,
   </tr>
--Bass (common), carp (common), flounder (uncommon), tilapia (rare), and catfish (legendary) are caught while fishing and provide a moderate amount of health depending on the rarity of the fish.
+-Bass (common), carp (common), flounder (uncommon), tilapia (rare), and catfish (legendary) are caught while fishing and provide a moderate amount of health depending on the rarity of the fish. The rarer the fish, the more difficult it is to catch
 
 
 ### **Crafting Recipes Table**
