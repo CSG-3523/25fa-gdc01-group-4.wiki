@@ -56,9 +56,9 @@
   </tr>
 </table>
 
--Stone and metal are resources collected in the mines,
+-Stone and metal are crafting ingredients collected in the mines,
   </tr>
--Sticks and fiber are resources found in bushes in the forest
+-Sticks and fiber are crafting ingredients found in bushes in the forest
 
 
 ### **Consumables Table**
