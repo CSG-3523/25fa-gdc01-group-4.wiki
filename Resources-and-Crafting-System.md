@@ -99,7 +99,7 @@
     <td>Restores HP</td>
     <td>+# HP</td>
     <td>Instant</td>
-    <td>99</td>
+    <td>9</td>
     <td>#</td>
     <td>Bass.png</td>
   </tr>
@@ -109,7 +109,7 @@
     <td>Restores HP</td>
     <td>+# HP</td>
     <td>Instant</td>
-    <td>99</td>
+    <td>9</td>
     <td>#</td>
     <td>Carp.png</td>
   </tr>
@@ -119,7 +119,7 @@
     <td>Restores HP</td>
     <td>+# HP</td>
     <td>Instant</td>
-    <td>99</td>
+    <td>9</td>
     <td>#</td>
     <td>Flounder.png</td>
   </tr>
@@ -129,7 +129,7 @@
     <td>Restores HP</td>
     <td>+# HP</td>
     <td>Instant</td>
-    <td>99</td>
+    <td>9</td>
     <td>#</td>
     <td>Tilapia.png</td>
   </tr>
@@ -139,7 +139,7 @@
     <td>Restores HP</td>
     <td>+# HP</td>
     <td>Instant</td>
-    <td>99</td>
+    <td>1</td>
     <td>#</td>
     <td>Catfish.png</td>
   </tr>
