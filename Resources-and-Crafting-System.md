@@ -56,6 +56,9 @@
   </tr>
 </table>
 
+-Stone and metal are collected in the mines,
+-Sticks and fiber are found in bushes in the forest
+
 ### **Consumables Table**
 <table>
   <tr>
